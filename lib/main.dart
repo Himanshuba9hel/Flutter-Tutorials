@@ -23,10 +23,33 @@ class MyApp extends StatelessWidget {
   // This widget is the root of your application.
   @override
   Widget build(BuildContext context) {
-    return const MaterialApp(
+    return MaterialApp(
       debugShowCheckedModeBanner: false,
       home: Scaffold(
         backgroundColor: Colors.blue,
+        body: Center(
+          child: Container(
+            height: 300,
+            width: 300,
+            decoration: BoxDecoration(
+              color: Colors.lightBlueAccent,
+              borderRadius: BorderRadius.circular(40)
+            ),
+            // color: Colors.green, // Without decoration
+            // padding: EdgeInsets.all(25), // For all Direction
+            // padding: EdgeInsets.only(left: 50, top: 20), // For Selective
+            padding: EdgeInsets.symmetric(vertical: 40, horizontal: 40),
+              //child: Text("Hello World!!! \nThis is $name!"), // Simple one-liner
+            child: Text(
+              "Hello World!!! \nThis is $name!", // Added missing comma here
+              style: const TextStyle(
+                color: Colors.black87,
+                fontSize: 24,
+                fontWeight: FontWeight.bold,
+              ),
+            ),
+          ),
+        ),
       ),
     );
   }
