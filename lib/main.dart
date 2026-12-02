@@ -27,6 +27,30 @@ class MyApp extends StatelessWidget {
       debugShowCheckedModeBanner: false,
       home: Scaffold(
         backgroundColor: Colors.blue,
+        appBar: AppBar(
+          elevation: 16, // Use a realistic elevation like 8–16; 100 is very large
+          shadowColor: Colors.black.withValues(alpha: 0.6),
+          scrolledUnderElevation: 16,
+          backgroundColor: const Color.fromARGB(255, 0, 89, 165),
+          leading: const Icon(
+            Icons.menu,
+            color: Colors.white,
+          ), // For Left
+          title: const Text(
+            "My App Bar",
+            style: TextStyle(
+              color: Colors.white,
+              fontSize: 24,
+              fontWeight: FontWeight.bold,
+            ),
+          ),
+          actions: const [
+            Icon(
+              Icons.logout,
+              color: Colors.white,
+            ),
+          ], // For Right Array
+        ),
         body: Center(
           child: Container(
             height: 300,
@@ -35,18 +59,11 @@ class MyApp extends StatelessWidget {
               color: Colors.lightBlueAccent,
               borderRadius: BorderRadius.circular(40)
             ),
-            // color: Colors.green, // Without decoration
-            // padding: EdgeInsets.all(25), // For all Direction
-            // padding: EdgeInsets.only(left: 50, top: 20), // For Selective
-            padding: EdgeInsets.symmetric(vertical: 40, horizontal: 40),
-              //child: Text("Hello World!!! \nThis is $name!"), // Simple one-liner
-            child: Text(
-              "Hello World!!! \nThis is $name!", // Added missing comma here
-              style: const TextStyle(
-                color: Colors.black87,
-                fontSize: 24,
-                fontWeight: FontWeight.bold,
-              ),
+            padding: EdgeInsets.all(40),
+            child: Icon(
+              Icons.favorite,
+              color: Colors.white,
+              size: 90,
             ),
           ),
         ),
