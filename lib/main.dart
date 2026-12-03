@@ -27,23 +27,20 @@ class MyApp extends StatelessWidget {
       debugShowCheckedModeBanner: false,
       home: Scaffold(
         backgroundColor: Colors.blue,
-        body: Column(
-          mainAxisAlignment: MainAxisAlignment.center, // end, spaceEvenly, spaceBetween, center
+        body: ListView(
+          scrollDirection: Axis.horizontal,
           children: [
             // 1st box
             Container(
-              height: 100,
-              width: 100,
+              width: 200,
               color: Color.fromARGB(255, 131, 206, 250),
             ),
             Container(
-              height: 100,
-              width: 100,
+              width: 200,
               color: Color.fromARGB(255, 44, 192, 255),
             ),
             Container(
-              height: 100,
-              width: 100,
+              width: 200,
               color: Color.fromARGB(255, 0, 175, 251),
             ),
           ],
