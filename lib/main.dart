@@ -29,16 +29,17 @@ class MyApp extends StatelessWidget {
         backgroundColor: Colors.blue,
         body: Column(
           mainAxisAlignment: MainAxisAlignment.center, // end, spaceEvenly, spaceBetween, center
+          crossAxisAlignment: CrossAxisAlignment.center, // start, end, center
           children: [
             // 1st box
             Container(
-              height: 100,
-              width: 100,
+              height: 200,
+              width: 200,
               color: Color.fromARGB(255, 131, 206, 250),
             ),
             Container(
-              height: 100,
-              width: 100,
+              height: 150,
+              width: 150,
               color: Color.fromARGB(255, 44, 192, 255),
             ),
             Container(
