@@ -28,6 +28,7 @@ class MyApp extends StatelessWidget {
       home: Scaffold(
         backgroundColor: Colors.blue,
         body: ListView(
+          scrollDirection: Axis.vertical,
           children: [
             // 1st box
             Container(
