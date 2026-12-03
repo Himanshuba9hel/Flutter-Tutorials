@@ -21,29 +21,29 @@ class MyApp extends StatelessWidget {
   final Set<String> myStringSet = const {"Str1", "Str2", ""};
 
   // This widget is the root of your application.
+
+  final List names = const ["Mohnish", "Ankit", "Abhishek",
+    "Rahul", "Himanshu", "Raj", "Ram", "Nakul", "Rahu",
+    "Krishna", "Sonia", "Sita", "Kishan", "Parash", "Jagjeet",
+    "Sharanjeet", "Rituraj", "Monika"];
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
       home: Scaffold(
         backgroundColor: Colors.blue,
-        body: ListView(
-          scrollDirection: Axis.horizontal,
-          children: [
-            // 1st box
-            Container(
-              width: 200,
-              color: Color.fromARGB(255, 131, 206, 250),
+        body: ListView.builder(
+            itemCount: names.length,
+            itemBuilder: (context, index) => ListTile(
+              title: Text(
+                "${index+1}. ${names[index]}",
+                style: TextStyle(
+                  color: Colors.white,
+                  fontSize: 24,
+                  fontWeight: FontWeight.bold,
+                ),
+              ),
             ),
-            Container(
-              width: 200,
-              color: Color.fromARGB(255, 44, 192, 255),
-            ),
-            Container(
-              width: 200,
-              color: Color.fromARGB(255, 0, 175, 251),
-            ),
-          ],
         ),
       ),
     );
