@@ -27,29 +27,17 @@ class MyApp extends StatelessWidget {
       debugShowCheckedModeBanner: false,
       home: Scaffold(
         backgroundColor: Colors.blue,
-        body: Center( // To keep it in center
+        body: Center(
           child: Stack(
-            alignment: Alignment.bottomRight, // center, centerRight, topRight,
+            alignment: Alignment.bottomRight,
             children: [
-              // Big Box
-              Container(
-                height: 300,
-                width: 300,
-                color: Color.fromARGB(255, 150, 175, 251),
-              ),
-              // Medium Box
-              Container(
-                height: 200,
-                width: 200,
-                color: Color.fromARGB(255, 100, 150, 251),
-              ),
-              // Small Box
-              Container(
-                height: 100,
-                width: 100,
-                color: Color.fromARGB(255, 50, 125, 251),
-              ),
-            ]
+              for (int i = 0; i < 4; i++)
+                Container(
+                  height: 400 - i*100,
+                  width:  400 - i*100,
+                  color: Color.fromARGB(255, 150 - i*50, 175 - i*25, 251),
+                ),
+            ],
           ),
         ),
       ),
