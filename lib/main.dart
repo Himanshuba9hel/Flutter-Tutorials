@@ -27,23 +27,14 @@ class MyApp extends StatelessWidget {
       debugShowCheckedModeBanner: false,
       home: Scaffold(
         backgroundColor: Colors.blue,
-        body: ListView(
-          scrollDirection: Axis.horizontal,
-          children: [
-            // 1st box
-            Container(
-              width: 200,
-              color: Color.fromARGB(255, 131, 206, 250),
-            ),
-            Container(
-              width: 200,
-              color: Color.fromARGB(255, 44, 192, 255),
-            ),
-            Container(
-              width: 200,
-              color: Color.fromARGB(255, 0, 175, 251),
-            ),
-          ],
+        body: GridView.builder(
+          itemCount: 65,
+            gridDelegate:
+              SliverGridDelegateWithFixedCrossAxisCount(crossAxisCount: 5),
+            itemBuilder: (context, index) => Container(
+                color: Color.fromARGB(255, index*2, 175-index*2, 251),
+                margin: EdgeInsets.all(5),
+            )
         ),
       ),
     );
