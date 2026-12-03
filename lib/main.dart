@@ -31,10 +31,6 @@ class MyApp extends StatelessWidget {
           // mainAxisAlignment: MainAxisAlignment.center, // end, spaceEvenly, spaceBetween, center
           // crossAxisAlignment: CrossAxisAlignment.center, // start, end, center
           children: [
-            Container(
-              height: 100,
-              color: Color.fromARGB(255, 44, 192, 255),
-            ),
             // 1st box
             Expanded(
               child: Container(
@@ -43,19 +39,17 @@ class MyApp extends StatelessWidget {
             ),
             // 2nd box
             Expanded(
+              flex: 2,
               child: Container(
                 color: Color.fromARGB(255, 44, 192, 255),
               ),
             ),
             // 3rd box
             Expanded(
+              flex: 3,
               child: Container(
                 color: Color.fromARGB(255, 0, 175, 251),
               ),
-            ),
-            Container(
-              height: 200,
-              color: Color.fromARGB(255, 44, 192, 255),
             ),
           ],
         ),
