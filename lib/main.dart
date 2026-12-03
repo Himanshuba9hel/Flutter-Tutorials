@@ -27,14 +27,30 @@ class MyApp extends StatelessWidget {
       debugShowCheckedModeBanner: false,
       home: Scaffold(
         backgroundColor: Colors.blue,
-        body: GridView.builder(
-          itemCount: 65,
-            gridDelegate:
-              SliverGridDelegateWithFixedCrossAxisCount(crossAxisCount: 5),
-            itemBuilder: (context, index) => Container(
-                color: Color.fromARGB(255, index*2, 175-index*2, 251),
-                margin: EdgeInsets.all(5),
-            )
+        body: Center( // To keep it in center
+          child: Stack(
+            alignment: Alignment.bottomRight, // center, centerRight, topRight,
+            children: [
+              // Big Box
+              Container(
+                height: 300,
+                width: 300,
+                color: Color.fromARGB(255, 150, 175, 251),
+              ),
+              // Medium Box
+              Container(
+                height: 200,
+                width: 200,
+                color: Color.fromARGB(255, 100, 150, 251),
+              ),
+              // Small Box
+              Container(
+                height: 100,
+                width: 100,
+                color: Color.fromARGB(255, 50, 125, 251),
+              ),
+            ]
+          ),
         ),
       ),
     );
