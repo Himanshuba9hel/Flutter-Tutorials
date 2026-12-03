@@ -27,45 +27,26 @@ class MyApp extends StatelessWidget {
       debugShowCheckedModeBanner: false,
       home: Scaffold(
         backgroundColor: Colors.blue,
-        appBar: AppBar(
-          elevation: 16, // Use a realistic elevation like 8–16; 100 is very large
-          shadowColor: Colors.black.withValues(alpha: 0.6),
-          scrolledUnderElevation: 16,
-          backgroundColor: const Color.fromARGB(255, 0, 89, 165),
-          leading: const Icon(
-            Icons.menu,
-            color: Colors.white,
-          ), // For Left
-          title: const Text(
-            "My App Bar",
-            style: TextStyle(
-              color: Colors.white,
-              fontSize: 24,
-              fontWeight: FontWeight.bold,
+        body: Column(
+          mainAxisAlignment: MainAxisAlignment.center, // end, spaceEvenly, spaceBetween, center
+          children: [
+            // 1st box
+            Container(
+              height: 100,
+              width: 100,
+              color: Color.fromARGB(255, 131, 206, 250),
             ),
-          ),
-          actions: const [
-            Icon(
-              Icons.logout,
-              color: Colors.white,
+            Container(
+              height: 100,
+              width: 100,
+              color: Color.fromARGB(255, 44, 192, 255),
             ),
-          ], // For Right Array
-        ),
-        body: Center(
-          child: Container(
-            height: 300,
-            width: 300,
-            decoration: BoxDecoration(
-              color: Colors.lightBlueAccent,
-              borderRadius: BorderRadius.circular(40)
+            Container(
+              height: 100,
+              width: 100,
+              color: Color.fromARGB(255, 0, 175, 251),
             ),
-            padding: EdgeInsets.all(40),
-            child: Icon(
-              Icons.favorite,
-              color: Colors.white,
-              size: 90,
-            ),
-          ),
+          ],
         ),
       ),
     );
