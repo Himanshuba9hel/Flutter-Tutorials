@@ -28,19 +28,19 @@ class MyApp extends StatelessWidget {
       home: Scaffold(
         backgroundColor: Colors.blue,
         body: ListView(
-          scrollDirection: Axis.vertical,
+          scrollDirection: Axis.horizontal,
           children: [
             // 1st box
             Container(
-              height: 325,
+              width: 200,
               color: Color.fromARGB(255, 131, 206, 250),
             ),
             Container(
-              height: 325,
+              width: 200,
               color: Color.fromARGB(255, 44, 192, 255),
             ),
             Container(
-              height: 325,
+              width: 200,
               color: Color.fromARGB(255, 0, 175, 251),
             ),
           ],
