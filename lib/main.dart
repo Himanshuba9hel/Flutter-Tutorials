@@ -33,16 +33,18 @@ class MyApp extends StatelessWidget {
       home: Scaffold(
         backgroundColor: Colors.blue,
         body: Center(
-          child: Stack(
-            alignment: Alignment.bottomRight,
-            children: [
-              for (int i = 0; i < 4; i++)
-                Container(
-                  height: 400 - i*100,
-                  width:  400 - i*100,
-                  color: Color.fromARGB(255, 150 - i*50, 175 - i*25, 252),
-                ),
-            ],
+          child: GestureDetector(
+            onTap: () {
+              print("User tapped!!");
+            },
+            child: Container(
+              height: 300,
+              width: 300,
+              color: Color.fromARGB(255, 131, 206, 250),
+              child: Center(child: Text(
+                  "Tap me!!",
+              )),
+            ),
           ),
         ),
       ),
