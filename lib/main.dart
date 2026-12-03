@@ -28,24 +28,34 @@ class MyApp extends StatelessWidget {
       home: Scaffold(
         backgroundColor: Colors.blue,
         body: Column(
-          mainAxisAlignment: MainAxisAlignment.center, // end, spaceEvenly, spaceBetween, center
-          crossAxisAlignment: CrossAxisAlignment.center, // start, end, center
+          // mainAxisAlignment: MainAxisAlignment.center, // end, spaceEvenly, spaceBetween, center
+          // crossAxisAlignment: CrossAxisAlignment.center, // start, end, center
           children: [
-            // 1st box
-            Container(
-              height: 200,
-              width: 200,
-              color: Color.fromARGB(255, 131, 206, 250),
-            ),
-            Container(
-              height: 150,
-              width: 150,
-              color: Color.fromARGB(255, 44, 192, 255),
-            ),
             Container(
               height: 100,
-              width: 100,
-              color: Color.fromARGB(255, 0, 175, 251),
+              color: Color.fromARGB(255, 44, 192, 255),
+            ),
+            // 1st box
+            Expanded(
+              child: Container(
+                color: Color.fromARGB(255, 131, 206, 250),
+              )
+            ),
+            // 2nd box
+            Expanded(
+              child: Container(
+                color: Color.fromARGB(255, 44, 192, 255),
+              ),
+            ),
+            // 3rd box
+            Expanded(
+              child: Container(
+                color: Color.fromARGB(255, 0, 175, 251),
+              ),
+            ),
+            Container(
+              height: 200,
+              color: Color.fromARGB(255, 44, 192, 255),
             ),
           ],
         ),
