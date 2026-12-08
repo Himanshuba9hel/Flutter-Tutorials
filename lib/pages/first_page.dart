@@ -8,12 +8,17 @@ class FirstPage extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(title: const Text('1st Page')),
-      body: Center(
-        child: ElevatedButton(
-          onPressed: () {
-            Navigator.pushNamed(context,'/secondpage');
-          },
-          child: const Text('Go to Second Page'),
+      drawer: Drawer(
+        backgroundColor: Colors.purple[100],
+        child: Column(
+          children: [
+            DrawerHeader(
+              child: Icon(
+                Icons.favorite,
+                size: 48,
+              ),
+            ),
+          ],
         ),
       ),
     );
