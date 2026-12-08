@@ -1,4 +1,6 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_tutorial/pages/first_page.dart';
+import 'package:flutter_tutorial/pages/second_dart.dart';
 
 void main() {
   runApp(const MyApp());
@@ -23,11 +25,9 @@ class MyApp extends StatelessWidget {
   // This widget is the root of your application.
   @override
   Widget build(BuildContext context) {
-    return const MaterialApp(
+    return MaterialApp(
       debugShowCheckedModeBanner: false,
-      home: Scaffold(
-        backgroundColor: Colors.blue,
-      ),
+      home: const FirstPage(),
     );
   }
 }
