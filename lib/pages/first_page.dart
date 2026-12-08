@@ -11,12 +11,7 @@ class FirstPage extends StatelessWidget {
       body: Center(
         child: ElevatedButton(
           onPressed: () {
-            Navigator.push(
-              context,
-              MaterialPageRoute(
-                builder: (context) => const SecondPage(),
-              ),
-            );
+            Navigator.pushNamed(context,'/secondpage');
           },
           child: const Text('Go to Second Page'),
         ),
