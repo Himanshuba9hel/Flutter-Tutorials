@@ -23,6 +23,11 @@ class MyApp extends StatelessWidget {
   final Set<String> myStringSet = const {"Str1", "Str2", ""};
 
   // This widget is the root of your application.
+
+  final List names = const ["Mohnish", "Ankit", "Abhishek",
+    "Rahul", "Himanshu", "Raj", "Ram", "Nakul", "Rahu",
+    "Krishna", "Sonia", "Sita", "Kishan", "Parash", "Jagjeet",
+    "Sharanjeet", "Rituraj", "Monika"];
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
