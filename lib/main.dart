@@ -1,4 +1,4 @@
-import 'package:flutter_tutorial/page/counter_page.dart';
+import 'package:flutter_tutorial/page/todo_page.dart';
 import 'package:material_ui/material_ui.dart';
 
 void main() {
@@ -12,7 +12,8 @@ class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      home: CounterPage()
+      debugShowCheckedModeBanner: false,
+      home: TodoPage()
     );
   }
 }
