@@ -32,18 +32,20 @@ class MyApp extends StatelessWidget {
       debugShowCheckedModeBanner: false,
       home: Scaffold(
         backgroundColor: Colors.blue,
-        body: ListView.builder(
-            itemCount: names.length,
-            itemBuilder: (context, index) => ListTile(
-              title: Text(
-                "${index+1}. ${names[index]}",
-                style: TextStyle(
-                  color: Colors.white,
-                  fontSize: 24,
-                  fontWeight: FontWeight.bold,
-                ),
-              ),
+        body: Center(
+          child: GestureDetector(
+            onTap: () {
+              print("User tapped!!");
+            },
+            child: Container(
+              height: 300,
+              width: 300,
+              color: Color.fromARGB(255, 131, 206, 250),
+              child: Center(child: Text(
+                  "Tap me!!",
+              )),
             ),
+          ),
         ),
       ),
     );
