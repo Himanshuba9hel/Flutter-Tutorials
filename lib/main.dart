@@ -1,4 +1,6 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_tutorial/pages/first_page.dart';
+import 'package:flutter_tutorial/pages/second_dart.dart';
 
 void main() {
   runApp(const MyApp());
@@ -30,24 +32,11 @@ class MyApp extends StatelessWidget {
   Widget build(BuildContext context) {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
-      home: Scaffold(
-        backgroundColor: Colors.blue,
-        body: Center(
-          child: GestureDetector(
-            onTap: () {
-              print("User tapped!!");
-            },
-            child: Container(
-              height: 300,
-              width: 300,
-              color: Color.fromARGB(255, 131, 206, 250),
-              child: Center(child: Text(
-                  "Tap me!!",
-              )),
-            ),
-          ),
-        ),
-      ),
+      home: const FirstPage(),
+      routes: {
+        '/firstpage': (context) => FirstPage(),
+        '/secondpage': (context) => SecondPage()
+      },
     );
   }
 }
