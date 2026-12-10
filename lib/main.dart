@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_tutorial/pages/first_page.dart';
 import 'package:flutter_tutorial/pages/home_page.dart';
+import 'package:flutter_tutorial/pages/profile_page.dart';
 import 'package:flutter_tutorial/pages/settings_page.dart';
 
 void main() {
@@ -23,6 +24,7 @@ class MyApp extends StatelessWidget {
   final Set<int> myIntSet = const {3, 5, 8, 1};
   final Set<String> myStringSet = const {"Str1", "Str2", ""};
 
+
   // This widget is the root of your application.
 
   final List names = const ["Mohnish", "Ankit", "Abhishek",
@@ -33,10 +35,11 @@ class MyApp extends StatelessWidget {
   Widget build(BuildContext context) {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
-      home: const FirstPage(),
+      home: FirstPage(),
       routes: {
         '/firstpage': (context) => FirstPage(),
         '/homepage': (context) => HomePage(),
+        '/profilepage': (context) => ProfilePage(),
         '/settingspage': (context) => SettingsPage()
       },
     );
